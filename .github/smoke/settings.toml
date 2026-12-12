@@ -1,0 +1,16 @@
+[mqtt]
+id = "adb-mqtt"
+host = "broker"
+port = 1883
+
+# Optional broker credentials; leave out to connect anonymously
+# username = "example"
+# password = "secret"
+
+# Topic that will be subscribed to. First plus sign will be replaced with device
+# id when publishing device updates.
+topic = "home/devices/adb/+"
+
+[device]
+ip = "192.0.2.10"
+name = "Android TV"
